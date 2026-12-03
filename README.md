@@ -1,5 +1,11 @@
 # Base Bench
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="base-bench — Every number base, unit and timezone on one page, with the working shown — offline, no accounts." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 <p>
