@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="base-bench — Every number base, unit and timezone on one page, with the working shown — offline, no accounts." width="100%">
+  <img src="assets/readme/card.svg" alt="base-bench: Every number base, unit and timezone on one page, with the working shown - offline, no accounts." width="100%">
 </p>
 <!-- visual:end -->
 
